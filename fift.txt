@@ -1,2 +1,3 @@
 fift
 lets go
+print("Hello world.")
